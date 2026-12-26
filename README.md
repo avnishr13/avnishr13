@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Anirudh%20Rathore&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20Developer%20%7C%20Data%20Scientist%20%7C%20Computer%20Vision%20Engineer&descAlignY=58&descSize=18&animation=twinkling" alt="header"/>
+<!-- Animated Header Banner: New Year version, up until 6 January 2027.
+     To go back, delete the image line below and uncomment the original header. -->
+<img width="100%" src="assets/new-year-snow.svg" alt="Anirudh Rathore. AI Developer, Data Scientist, Computer Vision Engineer. Happy New Year 2027."/>
+<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Anirudh%20Rathore&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20Developer%20%7C%20Data%20Scientist%20%7C%20Computer%20Vision%20Engineer&descAlignY=58&descSize=18&animation=twinkling" alt="header"/> -->
 
 <!-- Typing SVG -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Computer+Vision+%7C+RAG+%7C+Deep+Learning;Lead+AI+Developer+%40+VirtueCloud+%F0%9F%9A%80;MSc+AI+%40+Heriot-Watt+University+%F0%9F%8E%93;Author+of+%22Application+Development+using+Flutter%22+%F0%9F%93%98)](https://git.io/typing-svg)
